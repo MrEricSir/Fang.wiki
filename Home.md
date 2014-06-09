@@ -1,3 +1,18 @@
+# Platforms
+
+* Windows XP or better (optional OpenGL)
+* Mac OS X Snow Leopard or better
+
+# Technologies used
+
+* Qt 5.3
+** C++
+** QtQuick 2
+* QtWebKit
+** HTML
+** Javascript
+** CSS
+
 # What gets installed
 
 ## Installed files
