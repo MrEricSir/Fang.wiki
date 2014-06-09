@@ -6,12 +6,13 @@
 # Technologies used
 
 * Qt 5.3
-* * C++
-* * QtQuick 2
+ * C++
+ * QtQuick 2
+
 * QtWebKit
-* * HTML
-* * Javascript
-* * CSS
+ * HTML
+ * Javascript
+ * CSS
 
 # What gets installed
 
