@@ -14,10 +14,18 @@
  * Javascript
  * CSS
 
+# Build & Release process
+
+Eventually this will be automated.  For now:
+
+* Update version (TODO)
+* Wipe all files and build clean in Release mode
+* Mac: Run macDeploy.sh from the build folder to insert all dependencies into the app bundle
+
 # What gets installed
 
 ## Installed files
-None (for now).  The exe can be copied anywhere.
+None (for now).  The exe/app can be copied anywhere.
 
 ## Created files
 ### Windows
