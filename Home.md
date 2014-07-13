@@ -18,9 +18,28 @@
 
 Eventually this will be automated.  For now:
 
+## First steps
 * Update version (TODO)
 * Wipe all files and build clean in Release mode
-* Mac: Run macDeploy.sh from the build folder to insert all dependencies into the app bundle
+
+## Per-platform steps
+
+### Windows
+
+TODO
+
+### Mac
+
+* Run macDeploy.sh from the build folder to insert all dependencies into the app bundle
+
+TODO: 32/64 bit combined binary
+
+TODO: Sign binary
+
+
+### Ubuntu
+
+TODO
 
 # What gets installed
 
@@ -28,6 +47,14 @@ Eventually this will be automated.  For now:
 None (for now).  The exe/app can be copied anywhere.
 
 ## Created files
+
 ### Windows
+
 * ~\AppData\Local\EricSoft\Fang
 * HKEY_CURRENT_USER\Software\EricSoft\Fang
+
+### Mac OS X
+
+* ~/Library/Preferences
+ * com.ericsoft.Fang.plist
+ * fang.sqlite*
