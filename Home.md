@@ -5,7 +5,7 @@
 
 # Technologies used
 
-* Qt 5.3
+* Qt 5.4
  * C++
  * QtQuick 2
 
