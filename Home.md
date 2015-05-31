@@ -5,14 +5,15 @@
 
 # Technologies used
 
-* Qt 5.4
+* Qt 5.5 beta
  * C++
  * QtQuick 2
 
-* QtWebKit
+* QtWebEngine or QtWebView
  * HTML
  * Javascript
  * CSS
+ * WebSockets
 
 # Build & Release process
 
