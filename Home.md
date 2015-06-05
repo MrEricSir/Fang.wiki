@@ -42,6 +42,10 @@ TODO: Sign binary
 
 TODO
 
+## Android
+
+TODO
+
 # What gets installed
 
 ## Installed files
@@ -59,3 +63,10 @@ None (for now).  The exe/app can be copied anywhere.
 * ~/Library/Preferences
  * com.ericsoft.Fang.plist
  * fang.sqlite*
+
+## Build and run all unit tests
+
+    cd test/build
+    qmake ..
+    make
+    make check
