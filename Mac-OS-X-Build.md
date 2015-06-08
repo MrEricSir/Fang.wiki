@@ -1,7 +1,11 @@
-Basics:
+## Prerequisites
+
+Assume QTDIR is set and $QTDIR is appended to the PATH
+
+## Basics:
 
     cd build
-    qmake ..
+    qmake -config release ..
     make
     ../macDeploy.sh
 
