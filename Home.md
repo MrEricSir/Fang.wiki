@@ -8,43 +8,31 @@
 * Qt 5.5 beta
  * C++
  * QtQuick 2
+ * TidyLib
 
 * QtWebEngine or QtWebView
- * HTML
+ * HTML5
+ * XHTML
  * Javascript
  * CSS
  * WebSockets
 
 # Build & Release process
 
-Eventually this will be automated.  For now:
+This process is automated by TeamCity on [MiniBuilder](http://minibuilder.local:8111/)
 
 ## First steps
 * Update version (TODO)
-* Wipe all files and build clean in Release mode
+* Wipe all files and build clean
 
 ## Per-platform steps
 
-### Windows
+* [Mac](https://github.com/MrEricSir/Fang/wiki/Mac-OS-X-Build)
+* [Android](https://github.com/MrEricSir/Fang/wiki/Android-build)
+* Windows (TODO)
+* iOS (TODO)
+* Ubuntu (TODO)
 
-TODO
-
-### Mac
-
-* Run macDeploy.sh from the build folder to insert all dependencies into the app bundle
-
-TODO: 32/64 bit combined binary
-
-TODO: Sign binary
-
-
-### Ubuntu
-
-TODO
-
-## Android
-
-TODO
 
 # What gets installed
 
