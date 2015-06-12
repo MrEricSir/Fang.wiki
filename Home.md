@@ -29,7 +29,7 @@ This process is automated by TeamCity on [MiniBuilder](http://minibuilder.local:
 
 * [Mac](https://github.com/MrEricSir/Fang/wiki/Mac-OS-X-Build)
 * [Android](https://github.com/MrEricSir/Fang/wiki/Android-build)
-* Windows (TODO)
+* [Windows](https://github.com/MrEricSir/Fang/wiki/Windows-build)
 * iOS (TODO)
 * Ubuntu (TODO)
 
