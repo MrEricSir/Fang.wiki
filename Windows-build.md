@@ -20,3 +20,7 @@ Create a deploy folder, copy Fang.exe into and run Qt's deployment script:
     mkdir deploy
     copy Fang.exe deploy
     windeployqt --qmldir ../../qml deploy
+
+Finally, create the MSI installer with WiX by running the winDeploy batch file from the build/release folder:
+
+    ..\..\winDeploy.bat
