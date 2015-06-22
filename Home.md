@@ -1,3 +1,8 @@
+# Links
+
+* [GetFang.com](http://www.GetFang.com)
+* [Public Trello board](https://trello.com/b/UaFwWYhd/fang)
+
 # Platforms
 
 * Windows XP or better (optional OpenGL)
@@ -43,13 +48,13 @@ None (for now).  The exe/app can be copied anywhere.
 
 ### Windows
 
-* ~\AppData\Local\EricSoft\Fang
-* HKEY_CURRENT_USER\Software\EricSoft\Fang
+* ~\AppData\Local\EricGregory\Fang
+* HKEY_CURRENT_USER\Software\EricGregory\Fang
 
 ### Mac OS X
 
 * ~/Library/Preferences
- * com.ericsoft.Fang.plist
+ * com.ericgregory.Fang.plist
  * fang.sqlite*
 
 ## Build and run all unit tests
