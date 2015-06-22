@@ -38,6 +38,13 @@ This process is automated by TeamCity on [MiniBuilder](http://minibuilder.local:
 * iOS (TODO)
 * Ubuntu (TODO)
 
+## Deployment
+
+Each is platform deployed separately:
+
+    ./deployFile.sh ../../Downloads/Fang-armv7-[version].apk Fang-armv7.apk
+    ./deployFile.sh ../../Downloads/Fang-[version].dmg Fang.dmg
+    ./deployFile.sh ../../Downloads/Fang-[version].msi Fang.msi
 
 # What gets installed
 
