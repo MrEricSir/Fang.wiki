@@ -1,7 +1,6 @@
 # Links
 
 * [GetFang.com](http://www.GetFang.com)
-* [Public Trello board](https://trello.com/b/UaFwWYhd/fang)
 
 # Platforms
 
@@ -24,7 +23,7 @@
 
 # Build & Release process
 
-This process is automated by TeamCity on [MiniBuilder](http://minibuilder.local:8111/)
+TODO: Was previously on an internal TeamCity instance.
 
 ## First steps
 * Update version (TODO)
