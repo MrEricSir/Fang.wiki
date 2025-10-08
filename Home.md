@@ -9,7 +9,7 @@
 
 # Technologies used
 
-* Qt 5.5 beta
+* Qt 6.10
  * C++
  * QtQuick 2
  * TidyLib
@@ -63,17 +63,3 @@ None (for now).  The exe/app can be copied anywhere.
  * com.ericgregory.Fang.plist
  * fang.sqlite*
 
-# Testing
-
-## Build, run, and debug individual tests
-
-1. Open the `tests\AllUnitTests.pro` file in Qt Creator.
-1. From there, open the test subfolder. Right click on the individual `.pro` file to run or debug that suite.
-1. Individual tests in each suite are specified in the corresponding `.cpp` files. Thees can be temporarily commented out to focus on a single test. 
-
-## Build and run all unit tests
-
-    cd test/build
-    qmake ..
-    make
-    make check
